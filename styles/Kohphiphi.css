@@ -1,0 +1,103 @@
+.page {
+  position: relative;
+}
+
+.title {
+  color: rgb(32, 32, 134);
+  font-size: 50px;
+  text-shadow:
+    1px 1px 2px rgba(0, 0, 0, 0.7),
+    0 0 5px rgba(135, 206, 250, 0.7);
+  z-index: 10;
+  transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.monkey-img {
+  position: absolute;
+  top: 28%;    /* Adjust this to move the monkey down */
+  left: 36%;   /* Adjust this to place it over the sand or image */
+  width: 10%;   /* Resize as needed */
+  z-index: 10;   /* Ensure it appears above the photos */
+}
+
+.chicken-img {
+    position: absolute;
+    bottom: 0.03%;
+    left: 50%;
+    width: 33.3333%;
+    transform: translate(-50%, -50%) rotate(2.2deg);
+    z-index: 10;
+    pointer-events: none;
+}
+
+.swim-img {
+    position: absolute;
+    width: 6%;
+    top: 50%;
+    left: 31%;
+    transform: translate(-50%, -50%) rotate(40deg);
+    z-index: 10;
+}
+
+.shark-img {
+    position: absolute;
+    bottom: 5%;
+    right: 10%;
+    width: 15%;
+    z-index: 10;
+}
+
+.bluedoor-img {
+  position: absolute;
+  top: 36%;
+  left: 36%;
+  width: 28%;
+  height: 30%;
+  z-index: 10;
+  transition: 
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border 0.3s ease,
+    content 0.3s ease;
+    border: none;
+    transform-origin: center center;
+}
+
+.bluedoor-img:hover {
+  content: url('../images/Thailand/Koh Phi Phi/mayabay.jpg'); /* Swap image */
+  border: 5px solid white;
+  transform: scale(2); /* 30% enlargement */
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+              0 0 40px rgba(0, 191, 255, 0.4); /* Glow effect */
+  border-radius: 8px; /* Optional rounded corners */
+  z-index: 20; /* Make sure it's on top */
+}
+
+.hidden {
+    display: none;
+}
+
+.enlarge {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  transform-origin: center center;
+}
+
+.enlarge:hover {
+  transform: scale(3);
+  z-index: 10; /* Optional: Bring to front */
+}
+
+.shark-img.enlarge:hover {
+  transform: scale(1.5) translateY(-30%);
+  z-index: 20; /* Bring it above others */
+}
+
+.title:hover {
+  color: #00bfff; /* Brighter blue on hover */
+  transform: scale(1.05) rotate(-2deg);
+  text-shadow:
+    2px 2px 4px rgba(0, 0, 0, 0.9),
+    0 0 12px rgba(0, 191, 255, 0.9);
+}
